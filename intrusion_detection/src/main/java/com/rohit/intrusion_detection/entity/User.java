@@ -3,14 +3,13 @@ package com.rohit.intrusion_detection.entity;
 import com.rohit.intrusion_detection.Enum.Role;
 import jakarta.persistence.*;
 import org.hibernate.annotations.Audited;
-import org.hibernate.audit.AuditLog;
 
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.UUID;
 
 @Entity
-@Audited.Table(name = "users")
+@Table(name = "users")
 public class User {
 
     @Id
